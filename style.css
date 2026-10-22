@@ -1,0 +1,289 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #212529;
+}
+
+.navbar {
+    padding: 25px 0;
+}
+
+.navbar-brand {
+    color: #293cff;
+    font-size: 24px;
+}
+
+.nav-link {
+    color: #555;
+    font-size: 16px;
+    font-weight: 500;
+    margin-left: 8px;
+}
+
+.hero {
+    padding: 100px 0 0;
+    overflow: hidden;
+}
+
+.tag {
+    display: inline-block;
+    background: linear-gradient(90deg, #293cff, #df168d);
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 7px;
+    margin-bottom: 35px;
+}
+
+.intro {
+    color: #6c757d;
+    font-size: 32px;
+    font-weight: 300;
+    margin-bottom: 10px;
+}
+
+.main-title {
+    background: linear-gradient(90deg, #293cff, #cf168f);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    font-size: 76px;
+    font-weight: bold;
+    line-height: 1.2;
+    margin-bottom: 50px;
+}
+
+.buttons {
+    display: flex;
+    gap: 35px;
+}
+
+.buttons .btn {
+    width: 190px;
+    padding: 20px 15px;
+    border-radius: 9px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background-color: #293cff;
+    border-color: #293cff;
+}
+
+.btn-primary:hover {
+    background-color: #1929d8;
+    border-color: #1929d8;
+}
+
+.photo-box {
+    height: 560px;
+    background: linear-gradient(120deg, #293cff, #7924c7, #d71991);
+    border-radius: 90px 90px 0 0;
+    margin-top: 45px;
+    position: relative;
+}
+
+.person {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-height: 700px;
+    object-fit: contain;
+    object-position: bottom;
+    z-index: 2;
+}
+
+.dots {
+    position: absolute;
+    width: 45px;
+    height: 150px;
+    background-image: radial-gradient(circle, white 4px, transparent 4.5px);
+    background-size: 18px 18px;
+}
+
+.dots-one {
+    top: 65px;
+    right: 15px;
+}
+
+.dots-two {
+    bottom: 20px;
+    left: 10px;
+}
+
+.dots-three {
+    top: 105px;
+    right: -45px;
+    background-image: radial-gradient(circle, #293cff 4px, transparent 4.5px);
+}
+
+.dots-four {
+    bottom: 0;
+    left: -45px;
+    background-image: radial-gradient(circle, #293cff 4px, transparent 4.5px);
+}
+
+@media (max-width: 991px) {
+    .hero {
+        padding-top: 60px;
+    }
+
+    .main-title {
+        font-size: 55px;
+    }
+
+    .photo-box {
+        margin-top: 60px;
+        height: 500px;
+    }
+
+    .person {
+        max-height: 550px;
+    }
+}
+
+@media (max-width: 576px) {
+    .intro {
+        font-size: 24px;
+    }
+
+    .main-title {
+        font-size: 43px;
+        margin-bottom: 30px;
+    }
+
+    .tag {
+        font-size: 11px;
+        margin-bottom: 25px;
+    }
+
+    .buttons {
+        gap: 15px;
+    }
+
+    .buttons .btn {
+        width: 50%;
+        padding: 15px 10px;
+        font-size: 16px;
+    }
+
+    .photo-box {
+        height: 400px;
+        border-radius: 60px 60px 0 0;
+    }
+}
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Lato', sans-serif;
+}
+
+.about {
+    background-color: #f8f9fa;
+    min-height: 560px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 0;
+}
+
+.about .container {
+    max-width: 1000px;
+}
+
+.title {
+    font-size: 62px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    background: linear-gradient(90deg, #293cff, #d4148e);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.subtitle {
+    font-size: 25px;
+    font-weight: 300;
+    color: #212529;
+    margin-bottom: 35px;
+}
+
+.desc {
+    font-size: 20px;
+    line-height: 1.5;
+    font-weight: 300;
+    color: #6c757d;
+    margin-bottom: 30px;
+}
+
+.social {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+}
+
+.social a {
+    font-size: 38px;
+    text-decoration: none;
+    background: linear-gradient(90deg, #293cff, #d4148e);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.footer {
+    background-color: white;
+    padding: 35px 0;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 18px;
+    color: #111;
+}
+
+.links {
+    display: flex;
+    gap: 10px;
+    font-size: 18px;
+}
+
+.links a {
+    color: #0d6efd;
+}
+
+@media (max-width: 768px) {
+    .about {
+        min-height: 560px;
+        padding: 70px 15px;
+    }
+
+    .title {
+        font-size: 46px;
+    }
+
+    .subtitle {
+        font-size: 21px;
+    }
+
+    .desc {
+        font-size: 17px;
+    }
+
+    .footer .container {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .footer p,
+    .links {
+        font-size: 15px;
+    }
+}
